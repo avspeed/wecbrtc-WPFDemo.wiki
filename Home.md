@@ -17,6 +17,6 @@ Enter a meeting ID and your name and press <Join Meeting> and you will join the 
 
 Once you have successfully joined the meeting, you will see a preview of your own video
 
-<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/92589ad6-41bc-4f26-8c77-0be81f726bf9/01.12.2018-08.13.png"><img class="embeddedObject" src="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/92589ad6-41bc-4f26-8c77-0be81f726bf9/01.12.2018-08.13.png" width="644" height="951" border="0" /></a>
+<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/92589ad6-41bc-4f26-8c77-0be81f726bf9/01.12.2018-08.13.png"><img class="embeddedObject" src="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/92589ad6-41bc-4f26-8c77-0be81f726bf9/01.12.2018-08.13.png" width="444" height="751" border="0" /></a>
 
 
