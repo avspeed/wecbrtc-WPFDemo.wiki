@@ -19,4 +19,4 @@ Once you have successfully joined the meeting, you will see a preview of your ow
 
 When another user joins the meeting, you will both see and hear each other
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QQjx0NiGRog?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Default/media/34d75848-6afe-4dba-a280-ef465faa6fad/wpfquickdemo.gif"><img class="embeddedObject" src="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Default/media/34d75848-6afe-4dba-a280-ef465faa6fad/wpfquickdemo.gif" width="600" height="338" border="0" /></a>
