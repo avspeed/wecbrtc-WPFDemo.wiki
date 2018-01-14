@@ -1,0 +1,1 @@
+for support email support@avspeed.com or talk to us on gitter https://gitter.im/avspeed/Lobby 
