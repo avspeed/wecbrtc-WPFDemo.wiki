@@ -11,7 +11,7 @@ We provide a nodejs based signaling server for testing purposes(https://github.c
 2- Run the application
 The application opens up, initializes the WebRTC Engine shows the main screen that has a meeting ID field and a name field.
 
-<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/2629fd82-db2d-4341-b8a7-7944264a5c4d/01.11.2018-22.27.png"><img class="embeddedObject" src="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/2629fd82-db2d-4341-b8a7-7944264a5c4d/01.11.2018-22.27.png" width="540" height="333" border="0" /></a>
+<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/96b24e5e-df25-41cb-ae64-42aada564fd6/01.14.2018-09.41.png"><img class="embeddedObject" src="https://content.screencast.com/users/AVSPEEDInc.Suppo/folders/Snagit/media/96b24e5e-df25-41cb-ae64-42aada564fd6/01.14.2018-09.41.png" width="1019" height="872" border="0" /></a>
 
 Enter a meeting ID and your name and press <Join Meeting> and you will join the meeting ( in the screenshot we are entering a meeting called "Meeting 1"
 
